@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "funding-rate-mcp"
+version = "0.1.0"
+description = "MCP server for Hyperliquid perpetual funding rate opportunities"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "RJW34"}]
+keywords = ["mcp", "hyperliquid", "funding-rate", "crypto", "perpetual-futures", "trading", "defi"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "hyperliquid-python-sdk>=0.20.0",
+]
+
+[project.urls]
+Repository = "https://github.com/RJW34/funding-rate-mcp"
+
+[project.scripts]
+funding-rate-mcp = "funding_rate_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/funding_rate_mcp"]
