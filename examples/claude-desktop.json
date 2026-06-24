@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "funding-rate": {
+      "command": "python",
+      "args": ["-m", "funding_rate_mcp"]
+    }
+  }
+}
+

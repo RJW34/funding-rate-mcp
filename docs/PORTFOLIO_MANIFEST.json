@@ -1,0 +1,14 @@
+{
+  "name": "funding-rate-mcp",
+  "category": "read-only-market-intelligence",
+  "dataSources": ["Hyperliquid public market metadata"],
+  "sideEffects": "none",
+  "credentialRequirement": "none",
+  "executionBoundary": "no account, order, position, wallet, signing, custody, or trading automation",
+  "schemaMonitoring": {
+    "defaultMode": "mocked-offline",
+    "liveNetworkPolicy": "owner-gated/manual-only",
+    "ciPolicy": "mocked fixtures only; no live network calls"
+  }
+}
+
